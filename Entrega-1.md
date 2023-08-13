@@ -106,7 +106,7 @@ Marcos, 23 años. Futbolista amateur que juega en equipos de su zona por diversi
 - Perfil 2:
 Luis, 48 años. Es un dirigente de un club semiprofesional el cual está en busca de futbolistas amateurs para poder hacerles pruebas y sumarlos al equipo de reserva o primera. Sus conocimientos de informáticos son limitados, pero tiene experiencia a la hora del reclutamiento de nuevos jugadores. 
 
-Perfil 3:
+- Perfil 3:
 Juan, 27 años. Es un futbolista profesional que busca equipo en el exterior del país. Quiere crear un buen perfil de jugador para poder llamar la atención de equipos de 2da o 3era división fuera del país sin la necesidad de un representante. Tiene facilidad para utilizar aplicaciones y sitios web 
 
 # Escenarios de uso: 
