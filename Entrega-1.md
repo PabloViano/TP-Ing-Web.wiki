@@ -1,5 +1,5 @@
 
-# Justificación del Proyecto: Indicar de qué se trata, explicar el funcionamiento en general, qué se espera, cuál es la motivación. 
+# Justificación del Proyecto: 
 El proyecto se trata de un sitio web, donde los futbolistas van a poder subir sus características, sus estadísticas, imágenes y videos, para así darse a conocer a diferentes clubes. La motivación surge de ver como jugadores jóvenes con grandes cualidades no puedan explotar su potencial por la falta de oportunidades. Lo que esperamos del proyecto es lograr un sitio simple, fácil de utilizar donde se produzca una interacción entre jugadores y clubes, de manera que todos puedan hacerse conocer. 
 El funcionamiento básicamente se trata en que los futbolistas van a tener un perfil, donde se van a poder ver sus diferentes atributos e intereses. Una especie de “LinkedIn” pero para futbolistas.  
 
@@ -109,7 +109,7 @@ Luis, 48 años. Es un dirigente de un club semiprofesional el cual está en busc
 Perfil 3:
 Juan, 27 años. Es un futbolista profesional que busca equipo en el exterior del país. Quiere crear un buen perfil de jugador para poder llamar la atención de equipos de 2da o 3era división fuera del país sin la necesidad de un representante. Tiene facilidad para utilizar aplicaciones y sitios web 
 
-# Escenarios de uso: Detallar los 3 escenarios de uso principales, explicando la necesidad/motivación del usuario, y los pasos para resolver dicha necesidad usando el sitio. 
+# Escenarios de uso: 
 
 ### Escenario 1: Un usuario tiene la necesidad de encontrar un equipo 
 - Para poder encontrar un equipo el usuario podrá cambiar su estado en su perfil a “en busca de equipo”, para poder hacer esto deberá estar logeado y haber completado su perfil con datos obligatorios como: Nombre, Celular, Email, Zona y Posición. Luego de esto su perfil podrá aparecer en búsquedas de equipos que coincidan con las características del jugador y podrán ponerse en contacto con él para que juegue en su equipo.  
