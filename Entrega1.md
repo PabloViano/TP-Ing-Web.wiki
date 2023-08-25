@@ -98,24 +98,27 @@ Pudimos encontrar varias alternativas viables por las cuales nuestros potenciale
 
 **Usuario manager:** viene a buscar jugadores sin representación con el objetivo de contactarlos para así poder ser el su manager.  
 
+**Usuario administrador:** se encarga del mantenimiento y de la moderación del sitio.  
+
+
 ### Perfiles de usuarios: 
 
 - Perfil 1:
-Marcos, 23 años. Futbolista amateur que juega en equipos de su zona por diversión. Es joven y tiene facilidad para utilizar aplicaciones y sitios web. Su objetivo es encontrar un equipo para jugar los fines de semana 
+Marcos, 23 años. Futbolista amateur que juega en equipos de su zona por diversión. Es joven y tiene facilidad para utilizar aplicaciones y sitios web. Su objetivo es encontrar un equipo para jugar los fines de semana. El dispositivo que utiliza para acceder al sitio es una notebook de calidad media/baja.
 
 - Perfil 2:
-Luis, 48 años. Es un dirigente de un club semiprofesional el cual está en busca de futbolistas amateurs para poder hacerles pruebas y sumarlos al equipo de reserva o primera. Sus conocimientos de informáticos son limitados, pero tiene experiencia a la hora del reclutamiento de nuevos jugadores. 
+Luis, 48 años. Es un dirigente de un club semiprofesional el cual está en busca de futbolistas amateurs para poder hacerles pruebas y sumarlos al equipo de reserva o primera. Sus conocimientos de informáticos son limitados, pero tiene experiencia a la hora del reclutamiento de nuevos jugadores. El dispositivo que utiliza para acceder al sitio es una PC de escritorio de uso familiar (dentro de todo buena calidad).
 
 - Perfil 3:
-Juan, 27 años. Es un futbolista profesional que busca equipo en el exterior del país. Quiere crear un buen perfil de jugador para poder llamar la atención de equipos de 2da o 3era división fuera del país sin la necesidad de un representante. Tiene facilidad para utilizar aplicaciones y sitios web 
+Juan, 27 años. Es un futbolista profesional que busca equipo en el exterior del país. Quiere crear un buen perfil de jugador para poder llamar la atención de equipos de 2da o 3era división fuera del país sin la necesidad de un representante. Tiene facilidad para utilizar aplicaciones y sitios web. El dispositivo que utiliza para acceder al sitio es una notebook de calidad bastante buena. 
 
 # Escenarios de uso: 
 
 ### Escenario 1: Un usuario tiene la necesidad de encontrar un equipo 
 - Para poder encontrar un equipo el usuario podrá cambiar su estado en su perfil a “en busca de equipo”, para poder hacer esto deberá estar logeado y haber completado su perfil con datos obligatorios como: Nombre, Celular, Email, Zona y Posición. Luego de esto su perfil podrá aparecer en búsquedas de equipos que coincidan con las características del jugador y podrán ponerse en contacto con él para que juegue en su equipo.  
 
-### Escenario 2: Un usuario tiene la necesidad de subir un video a su perfil 
-- Para que un usuario pueda subir un video a su perfil deberá ir a la sección de multimedia en su perfil, elegir la opción cargar nuevo video, elegir dentro de sus archivos el video a subir. Luego de esto el video será posteado en su perfil como contenido multimedia. 
+### Escenario 2: Un usuario tiene la necesidad de darse a conocer a los distintos clubes y representantes. 
+- Para que un usuario pueda mostrar sus cualidades podrá hacerlo subiendo sus estadísticas o deberá ir a la sección de multimedia en su perfil, elegir la opción cargar nuevo video, elegir dentro de sus archivos el video a subir. Luego de esto el video será posteado en su perfil como contenido multimedia, al igual que sus estadísticas podrán encontrarse en su perfil. 
 
 ### Escenario 3: Un equipo quiere encontrar futbolistas para su equipo  
 - Para que un equipo pueda encontrar futbolistas debe ir a la sección búsqueda en el inicio del sitio, en donde puede filtrar según las características que esté buscando. Si encuentra un futbolista que le interese, puede entrar en su perfil y buscar los datos de contacto.  
