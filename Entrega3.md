@@ -5,7 +5,7 @@
 **Publicaciones:**
 
 ![Flujo_de_estados_corregido_publicaciones](https://github.com/PabloViano/TP-Ing-Web/assets/102260608/d403dc30-3d32-4c29-859e-864b16f1dd19)
-420a-922c-20e6b03638a1)
+
 
 **Perfiles:**
 
