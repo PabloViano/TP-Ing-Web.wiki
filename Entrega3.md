@@ -6,6 +6,7 @@
 ![DPublicacion](https://github.com/PabloViano/TP-Ing-Web/assets/101854542/5ce938a2-7558-44bb-a873-f2c45fd06a03)
 
 
+
 **Perfiles:**
 
-![perfil drawio](https://github.com/PabloViano/TP-Ing-Web/assets/101854542/6327a740-baa9-43c1-a57c-5e41b1bcf224)
+![Perfiles](https://github.com/PabloViano/TP-Ing-Web/assets/101854542/6327a740-baa9-43c1-a57c-5e41b1bcf224)
