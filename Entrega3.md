@@ -3,6 +3,7 @@
 
 # Flujo de estados del contenido principal
 **Publicaciones:**
+
 ![DPublicacion](https://github.com/PabloViano/TP-Ing-Web/assets/101854542/5ce938a2-7558-44bb-a873-f2c45fd06a03)
 
 
