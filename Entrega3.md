@@ -8,4 +8,4 @@
 
 **Perfiles:**
 
-![flujo_de_estados_corregido_perfiles](https://github.com/PabloViano/TP-Ing-Web/assets/102260608/f0cb192f-6f02-45d2-b9fe-3f895ee1bc55)
+![perfil drawio](https://github.com/PabloViano/TP-Ing-Web/assets/101854542/6327a740-baa9-43c1-a57c-5e41b1bcf224)
